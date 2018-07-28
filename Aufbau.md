@@ -1,0 +1,1 @@
+Auf dieser Seite wird beschrieben wie die WortUhr aufgebaut wird.
