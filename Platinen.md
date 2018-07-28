@@ -1,0 +1,2 @@
+Auf diesen Seiten wird der Aufbau der beiden Platinen und der LED Stränge beschrieben.
+Die Reihenfolge beim Aufbau ist nicht relevant, es sollte jedoch zuerst mit dem Projektleiter gesprochen werden, bevor mit einem Teil begonnen wird. 
