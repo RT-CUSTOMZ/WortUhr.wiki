@@ -12,11 +12,17 @@ Es kann passieren, dass der Ausgangspin D_out von der LED **vor** der herausgetr
 ## 5. Hilfe
 Wenn ihr euch nicht sicher seid, könnt ihr immer eure Betreuer fragen :)
 
+***
+
 # 2. LEDs zählen
 Es werden insgesamt 342 (19x18) LEDs pro WortUhr benötigt.
 
+***
+
 # 3. Kupfer Pads verzinnen
 Die Kupfer Pads müssen alle mit Lötzinn versehen werden. Hilfreich kann hierbei der Einsatz von Flussmittel sein.
+
+***
 
 # 4. Drähte zuschneiden 
 * Die optimale Länge der Drähte beträgt 9mm. Der Draht ist 1mm dick.
@@ -24,13 +30,37 @@ Die Kupfer Pads müssen alle mit Lötzinn versehen werden. Hilfreich kann hierbe
 * Alternativ kann auch die Tafelschere im Ätzraum genutzt werden um die Drähte auf die entsprechende Länge zu schneiden. Dafür kann am hinteren Ende der Tafelschere ein Bolzen über eine Schraube eingestellt werden.
 * Es werden etwa 1000 solcher Drähte pro WortUhr benötigt. Das sind insgesamt 10m Draht.
 
+***
+
 # 5. LEDs trennen
 Alle LEDs müssen in diesem Schritt voneinander getrennt werden. Es muss darauf geachtet werden, dass die Pads mittig mit einem kleinen Seitenschneider (ein großer ist unpräzise beim Schnitt) durchtrennt werden. Es sollte sehr sorgsam gemacht werden, damit möglicht keine LEDs verschwendet werden. Wenn eines der Pads aus versehen abgeschnitten wurde, ist die LED unbrauchbar. Außerdem ist das Löten sehr viel einfacher wenn die Pads immer gleich groß sind.
 
+***
+
 # 6. Löten
 ## 1. Schablonen
-Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinahe Quadratische Aussparungen, die zur Platzierung der LEDs dienen. Die Langen Aussparungen dienen hingegen zur Platzierung der Drahtstücke.
+Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinahe Quadratische Aussparungen, die zur Platzierung der LEDs dienen. Die Langen Aussparungen dienen hingegen zur Platzierung der Drahtstücke. Der Streifen der hieraus erzäugt wird ist ein halber LED Strang. Diese Schablonen sind für den wiederholten Gebrauch erstellt worden und sollten deshalb vorsichtig verwendet werden.
 ## 2. Einlegen in die Schablone
 Die LEDs werden in die Schablonen eingelegt. **Wichtig** ist hierbei die Einhaltung der Datenrichtung. Diese wird durch kleine Pfeile auf den LED Streifen gekennzeichnet. Beim Einlegen in die Schablone müssen alle Pfeile in die gleiche Richtung zeigen. 
+
+### Säubern der Schablone
+Da das aus dem Lötzinn ausgetretene Flussmittel die Schablone und die Unterlage nach und nach verklebt, ist es hilfreich, diese ab un zu mit Patinenreiniger zu säubern. Hiermit sollte jedoch sparsam umgegangen werden. Bevor die Schablone wieder genutzt wird, sollten die Oberflächen mit einem Papiertuch getrocknet werden. Die LED Streifen sollten nicht mit dem Reiniger in Berührung kommen.
+
 ## 3. Drähte
-Die Drähte werden mit einer Pinzette in die Drahtaussparungen der Schablone gelegt. Durch den heißen Lötkolben werden die Drähte in das Lötzinn versenkt.
+Die Drähte werden mit einer Pinzette in die Draht-Aussparungen der Schablone gelegt. Durch den heißen Lötkolben werden die Drähte in das Lötzinn versenkt. Wenn dies nicht sofort funktioniert, kann die Zugabe von Lötzinn helfen. Außerdem kann das hin und herziehen des Lötkolbens über den Draht helfen.
+
+***
+
+# 7. Streifen von der Schablone trennen
+**Vorsicht beim Herauslösen der Streifen!!!!** Durch die dicke der Drähte wird die Hitze des Lötkolbens sehr lange im Streifen gespeichert. Man muss darauf achten, dass die Oberfläche der Drähte glatt ist und kein überschüssiges Lötzinn das Heraustrennen der Streifen verhindert. Falls das der Fall ist, muss man den Lötkolben erneut über die Drähte ziehen.
+
+***
+
+8. Strang vervollständigen
+* Über das ausgeteilte Schablonen-Restück können zwei der Streifen aneinandergelötet werden. **Vorsicht**, beim Einlegen in die Schablone muss wieder auf die Datenrichtung Richtung der Streifen geachtet werden.
+* An den Anfang und das Ende des Stranges müssen zum Abschluss noch jeweils Stiftleisten angelötet werden.
+
+***
+ 
+9. Strang testen
+Da ab und zu die Drähte nicht richtig mit den Pads verbunden sind und da die LEDs durch die wiederholt hohen Temperaturen des Lötkolbens einen Defekt haben können, müssen die Stränge zum Schluss noch einmal getestet werden.
