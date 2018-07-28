@@ -1,1 +1,0 @@
-Willkommen zum WortUhr Wiki!
