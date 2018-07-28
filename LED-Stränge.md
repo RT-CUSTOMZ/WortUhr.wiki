@@ -4,7 +4,7 @@ Um die LED Streifen zu löten müssen die folgenden Schritte ausgeführt werden:
 ## 1. Microcontroller Board
 Zum Testen der LEDs wird ein Microcontroller Board an die Teilnehmer ausgegeben. 
 ## 2. Anschluss an die Versorgungsleitungen und Datenleitung
-An die LED Streifen ist eine Buchsenleiste angeschlossen. Die 5V und GND Pins müssen an ein 5 Volt Labornetzteil angeschlossen werden. Der Din (Data In) Pin des LED Streifens wird an den Pin ... am Microcontroller Board angeschlossen.
+An die LED Streifen ist eine Buchsenleiste angeschlossen. Die 5V und GND (0V) Pins müssen an ein 5 Volt Labornetzteil angeschlossen werden. Der Din (Data In) Pin des LED Streifens wird an den Pin ... am Microcontroller Board angeschlossen.
 ## 3. Kontrolle der LEDs
 Anschließend wird geschaut ob alle Pins an dem Streifen leuchten. Die erste LED die nicht Leuchtet wird aus dem Streifen herausgeschnitten. Anschließend wird der der nächste Pin (von den LEDs die noch nicht geleuchtet haben) wieder an den funktionierenden Teil angelötet.
 ## 4. Defekte Ausgangspins
