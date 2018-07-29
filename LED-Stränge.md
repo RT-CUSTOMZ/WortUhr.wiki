@@ -6,7 +6,7 @@ Zum Testen der LEDs wird ein Microcontroller Board an die Teilnehmer ausgegeben.
 ## 2. Anschluss an die Versorgungsleitungen und Datenleitung
 An die LED Streifen ist eine Buchsenleiste angeschlossen. Die 5V und GND (0V) Pins müssen an ein 5 Volt Labornetzteil angeschlossen werden. Der Din (Data In) Pin des LED Streifens wird an den Pin ... am Microcontroller Board angeschlossen.
 ## 3. Kontrolle der LEDs
-Anschließend wird geschaut ob alle LEDs an dem Streifen leuchten. Die erste LED die nicht Leuchtet wird aus dem Streifen herausgeschnitten. Anschließend wird der der nächste Pin (von den LEDs die noch nicht geleuchtet haben) wieder an den funktionierenden Teil angelötet.
+Anschließend wird geschaut ob alle LEDs an dem Streifen leuchten. Die erste LED die nicht leuchtet wird aus dem Streifen herausgeschnitten. Anschließend wird der der nächste Pin (von den LEDs die noch nicht geleuchtet haben) wieder an den funktionierenden Teil angelötet.
 ## 4. Defekte Ausgangspins
 Es kann passieren, dass der Ausgangspin D_out von der LED **vor** der herausgetrennten kaputt ist. Wenn mehr als eine LED nacheinander nicht leuten, sollte dies zuerst getestet werden. Die LED wird dann wieder herausgetrennt und die zuvor herausgetrennte LED kann erstmal wieder in den Strang eingelötet werden, da ja vermutlich der Ausgang der vorherigen kaputt ist und nicht der Eingang dieser LED. Diese Schritte müssen wiederholt werden, bis alle verbleibenden LEDs am Strang leuchten.
 ## 5. Hilfe
