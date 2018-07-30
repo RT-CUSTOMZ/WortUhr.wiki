@@ -15,7 +15,7 @@ Wenn ihr euch nicht sicher seid, könnt ihr immer eure Betreuer fragen :)
 ***
 
 # 2. LEDs zählen
-Es werden insgesamt 342 (19x18) LEDs pro WortUhr benötigt.
+Es werden insgesamt 342 (19x18) (ca. 150 ml) LEDs pro WortUhr benötigt.
 
 ***
 
