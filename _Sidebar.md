@@ -4,5 +4,5 @@
    + [LED Stränge](https://github.com/piapia1991/WortUhr/wiki/LED-Str%C3%A4nge)
    + [Power-Platine](https://github.com/piapia1991/WortUhr/wiki/Power-Platine)
    + [Steuer-Platine](https://github.com/piapia1991/WortUhr/wiki/Steuer-Platine)
-
-### 4. [Aufbau](https://github.com/piapia1991/WortUhr/wiki/Aufbau)
+### 4. [Inbetriebnahme](https://github.com/piapia1991/WortUhr/wiki/Inbetriebnahme)
+### 5. [Aufbau](https://github.com/piapia1991/WortUhr/wiki/Aufbau)
