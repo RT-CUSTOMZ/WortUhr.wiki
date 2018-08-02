@@ -1,7 +1,8 @@
 Auf dieser Seite wird beschrieben wie die WortUhr aufgebaut wird.
 
 # Rückwand Uhr
-auf der Rückwand müssen Bohrungen für die beiden Taster gemacht werden. Außerdem muss ein Ausschnitt für den Netzteilstecker gemacht werden.
+Auf der Rückwand müssen Bohrungen für die beiden Taster gemacht werden. Außerdem muss ein Ausschnitt für den Netzteilstecker gemacht werden.
+Wenn man die Rückwand so hält, dass die Aufhängung so ist, wie sie später an die Wand kommt, dann ist der Ausschnitt unten rechts in der Ecke. Die Größe beträgt 7,5 x 2 cm.
 
 ![Rückwand](https://github.com/piapia1991/WortUhr/blob/master/Hardware/Media/R%C3%BCckwand.JPG)
 
