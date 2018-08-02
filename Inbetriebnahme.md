@@ -5,13 +5,13 @@ Wichtig ist die Kurzschlussprüfung zwischen VCC und GND mit einem Multimeter.
 
 ## Test
 Zunächst wird die Platine an 12V angeschlossen (Die Optokoppler werden noch nicht aufgesteckt). Dann werden die Spannungspegel überprüft.
-Wenn das in Ordnung ist dann Können die Vias reingesteckt werden und es kann erneut getestet werden.
+Wenn das in Ordnung ist dann können die Optokoppler reingesteckt werden und es kann erneut getestet werden.
 
 # Steuerplatine
 Auch hier wird wieder eine Sichtprüfung der Lötstellen, Kondensatorpolung und Kurzschlüsse gemacht.
 
 # Zusammenstecken
-Die Beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden.
+Die beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden.
 Das STM Board wird auf die Platine gesteckt. Das ESP Board und die RTC ist für den ersten Test nicht nötig.
 Anschließend wird zwischen die beiden Platinen der erste LED Streifen zum Testen gesteckt.
 Der erste Streifen geht von der Steuerplatine ganz links runter auf die Powerplatine (Pfeilrichtung beachten).
