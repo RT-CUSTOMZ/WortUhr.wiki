@@ -1,2 +1,2 @@
-Auf diesen Seiten wird der Aufbau der beiden Platinen und der LED Stränge beschrieben.
-Die Reihenfolge beim Aufbau ist nicht relevant, es sollte jedoch zuerst mit dem Projektleiter gesprochen werden, bevor mit einem Teil begonnen wird. 
+In den folgenden Unterkapiteln wird der Aufbau der beiden Platinen und der LED Stränge beschrieben.
+Die Reihenfolge beim Aufbau ist grundsätzlich nicht relevant, falls ihr dieses Projekt im Rahmen der Campuswoche umsetzt, solltet ihr euch jedoch zuerst mit eurem Projektleiter absprechen. 
