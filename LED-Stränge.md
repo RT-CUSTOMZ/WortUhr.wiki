@@ -15,12 +15,14 @@ Wenn ihr euch nicht sicher seid, könnt ihr immer eure Betreuer fragen :)
 ***
 
 # 2. LEDs zählen
-Es werden insgesamt 342 (19x18) (ca. 150 ml) LEDs pro WortUhr benötigt.
+Es werden insgesamt 342 (19x18) (ca. 150 ml :) ) LEDs pro WortUhr benötigt.
 
 ***
 
 # 3. Kupfer Pads verzinnen
 Die Kupfer Pads müssen alle mit Lötzinn versehen werden. Hilfreich kann hierbei der Einsatz von Flussmittel sein.
+
+>Bild verzinnen
 
 ***
 
@@ -40,8 +42,13 @@ Alle LEDs müssen in diesem Schritt voneinander getrennt werden. Es muss darauf 
 # 6. Löten
 ## 1. Schablonen
 Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinahe Quadratische Aussparungen, die zur Platzierung der LEDs dienen. Die Langen Aussparungen dienen hingegen zur Platzierung der Drahtstücke. Der Streifen der hieraus erzäugt wird ist ein halber LED Strang. Diese Schablonen sind für den wiederholten Gebrauch erstellt worden und sollten deshalb vorsichtig verwendet werden.
+
+>Bild Schablone
+
 ## 2. Einlegen in die Schablone
 Die LEDs werden in die Schablonen eingelegt. **Wichtig** ist hierbei die Einhaltung der Datenrichtung. Diese wird durch kleine Pfeile auf den LED Streifen gekennzeichnet. Beim Einlegen in die Schablone müssen alle Pfeile in die gleiche Richtung zeigen. 
+
+>Bild LEDs in Schablone
 
 ### Säubern der Schablone
 Da das aus dem Lötzinn ausgetretene Flussmittel die Schablone und die Unterlage nach und nach verklebt, ist es hilfreich, diese ab un zu mit Patinenreiniger zu säubern. Hiermit sollte jedoch sparsam umgegangen werden. Bevor die Schablone wieder genutzt wird, sollten die Oberflächen mit einem Papiertuch getrocknet werden. Die LED Streifen sollten nicht mit dem Reiniger in Berührung kommen.
@@ -54,11 +61,15 @@ Die Drähte werden mit einer Pinzette in die Draht-Aussparungen der Schablone ge
 # 7. Streifen von der Schablone trennen
 **Vorsicht beim Herauslösen der Streifen!!!!** Durch die dicke der Drähte wird die Hitze des Lötkolbens sehr lange im Streifen gespeichert. Man muss darauf achten, dass die Oberfläche der Drähte glatt ist und kein überschüssiges Lötzinn das Heraustrennen der Streifen verhindert. Falls das der Fall ist, muss man den Lötkolben erneut über die Drähte ziehen.
 
+>Bild heraustrennen
+
 ***
 
 8. Strang vervollständigen
-* Über das ausgeteilte Schablonen-Restück können zwei der Streifen aneinandergelötet werden. **Vorsicht**, beim Einlegen in die Schablone muss wieder auf die Datenrichtung Richtung der Streifen geachtet werden.
+* Über die ausgeteilten Schablonen zwei der Streifen aneinandergelötet werden. **Vorsicht**, beim Einlegen in die Schablone muss wieder auf die Datenrichtung Richtung der Streifen geachtet werden.
 * An den Anfang und das Ende des Stranges müssen zum Abschluss noch jeweils Stiftleisten angelötet werden.
+
+>Bild fertiger Strang
 
 ***
  
