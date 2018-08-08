@@ -11,6 +11,8 @@ Ein korrekt ausgestatteter Lötplatz besteht aus
 * einer Lötunterlage und
 * ggf. Draht für Vias (max. 0,6mm)
 
+> Bild Lötplatz
+
 # Werkzeug im RT Labor
 In den Werkzeugblöcken im Labor befinden sich die folgenden Werkzeuge:
 * Kreuzschraubendreher
@@ -21,8 +23,13 @@ In den Werkzeugblöcken im Labor befinden sich die folgenden Werkzeuge:
 * Seitenschneider
 * Zange
 
+> Bild Werkzeugblock
+
 # Biegen der Bauteile
-Damit Widerstände in die vorgesehenen Bohrungen der Platine passen, müssen diese vorab mit einer Biegehilfe oder einer Zange gebogen werden. Bei der Biegehilfe ist der Widerstand immer in die kleinstmögliche Kerbe zu legen um danach die Drähte umzubiegen. Bei Transistoren im TO−92 Gehäuse muss teilweise der mittlere Pin noch zur runden Seite hin gebogen werden, damit diese in die Bohrungen der Leiterplatte passen.
+Damit Widerstände in die vorgesehenen Bohrungen der Platine passen, müssen diese vorab mit einer Biegehilfe oder einer Zange gebogen werden. Bei der Biegehilfe ist der Widerstand immer in die kleinstmögliche Kerbe zu legen um danach die Drähte umzubiegen. 
+> Bild Biegehilfe mit Widerstand
+
+Bei Transistoren im TO−92 Gehäuse muss teilweise der mittlere Pin noch zur runden Seite hin gebogen werden, damit diese in die Bohrungen der Leiterplatte passen.
 
 >Bild BC337
 
