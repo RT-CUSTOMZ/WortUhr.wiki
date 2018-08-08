@@ -2,7 +2,7 @@
 Die Powerplatine besteht aus drei Teilen, die **in einem späteren Schritt** voneinander getrennt werden und dann als lange Platine über die seitlichen Pads aneinander gelötet wird. 
 # Aufbau 
 > Zu beachten bei selbst hergestellten Platinen:
-Zuerst müssen die Vias der Platine gelötet werden, um die Leiterbahnen auf beiden Seiten miteinander zu verbinden. Im nachfolgenden Viaplan kann die Position jedes Vias eingesehen werden. Außedem wird von den Projektleitern eine Viaschablone
+Zuerst müssen die Vias der Platine gelötet werden, um die Leiterbahnen auf beiden Seiten miteinander zu verbinden. Im nachfolgenden Viaplan kann die Position jedes Vias eingesehen werden. Außerdem wird von den Projektleitern auf Wunsch eine Viaschablone ausgeteilt.
 
 > Link Viaplan
 
