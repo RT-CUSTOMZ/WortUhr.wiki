@@ -27,3 +27,13 @@ Gleiches gilt auch für den STM, wobei hier über den Stiftleisten mit Jumper au
 Den Aufbau der WortUhr ohne Scheibe kann man im folgenden Bild erkennen.
 
 ![Aufgebautes Gitter](https://github.com/piapiekarek/WortUhr/blob/master/Media/Aufbau%20mit%20Gitter.JPG)
+
+# Folie Rakeln
+
+> Kathi
+
+# Ende
+
+Wir hoffen dass ihr viel Freude an diesem Projekt habt!
+
+![Fertige WortUhr](https://github.com/piapiekarek/WortUhr/blob/master/Media/Fertig.jpg)
