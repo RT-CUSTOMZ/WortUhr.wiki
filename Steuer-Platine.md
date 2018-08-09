@@ -54,7 +54,7 @@ Der Bestückungsplan der Lötseite befindet sich hier:
 
 | Bauteilname             | Name im Schaltplan / Bestückungsplan | Anzahl | Bemerkung                                                                                                                                                                                                            |
 |-------------------------|--------------------------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Buchsenleiste gewinkelt | X110-115, X222-227, X302-306         | 19     | Die Buchsenleisten lassen sich mit einem Trick leichter voneinander trennen: Man zieht vor dem zerschneiden mit dem Seitenschneider jeden 4. Pin aus der Buchsenleiste heraus und schneidet genau da in das Plastik. |
+| Buchsenleiste gewinkelt | X110-115, X222-227, X302-306         | 19     | Die Buchsenleisten lassen sich mit einem Trick leichter voneinander trennen: Man zieht vor dem zerschneiden mit dem Seitenschneider jeden 4. Pin aus der Buchsenleiste heraus und schneidet genau da in das Plastik. Die Buchsenleisten müssen so herum angelötet werden, dass die Buchse plan am Platinenrand anliegt.|
 
 # Anschlussplan
 
