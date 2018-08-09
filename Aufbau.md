@@ -24,6 +24,6 @@ In diesem Foto kann man die Stelle erkennen, an der der äußerste Streifen Numm
 ![STM Gitter bearbeitet](https://github.com/piapiekarek/WortUhr/blob/master/Media/STM%20Gitter%20bearbeitet.JPG)
 Gleiches gilt auch für den STM, wobei hier über den Stiftleisten mit Jumper auch noch oder obere Steg abgeschnitten werden muss, da das Gitter sonst nicht richtig auf der Scheibe liegt.
 
-Den vollständigen Aufbau der WortUhr kann man im folgenden Bild erkennen.
+Den Aufbau der WortUhr ohne Scheibe kann man im folgenden Bild erkennen.
 
 ![Aufgebautes Gitter](https://github.com/piapiekarek/WortUhr/blob/master/Media/Aufbau%20mit%20Gitter.JPG)
