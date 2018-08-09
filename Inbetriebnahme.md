@@ -18,3 +18,5 @@ Anschließend wird zwischen die beiden Platinen der erste LED Streifen zum Teste
 Der erste Streifen geht von der Steuerplatine ganz links runter auf die Powerplatine (Pfeilrichtung beachten).
 Nun können die Platinen mit einem Labornetzteil auf 12V getestet werden. Der Strom sollte erst langsam hochgestellt werden.
 Wenn dies funktioniert können weitere LED Streifen bei ausgeschalteter Platine hinzugefügt werden.
+
+![Aufbau der Platinen](https://github.com/piapiekarek/WortUhr/blob/master/Media/Aufbau.JPG)
