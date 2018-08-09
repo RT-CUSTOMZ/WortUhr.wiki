@@ -6,5 +6,6 @@
    + [Power-Platine](https://github.com/piapia1991/WortUhr/wiki/Power-Platine)
    + [Steuer-Platine](https://github.com/piapia1991/WortUhr/wiki/Steuer-Platine)
 ### 5. [Programmierung](https://github.com/piapia1991/WortUhr/wiki/Programmierung)
+   + [Pin Belegung](https://github.com/piapiekarek/WortUhr/wiki/Pin-Belegung)
 ### 6. [Inbetriebnahme](https://github.com/piapia1991/WortUhr/wiki/Inbetriebnahme)
 ### 7. [Aufbau](https://github.com/piapia1991/WortUhr/wiki/Aufbau)
