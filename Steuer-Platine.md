@@ -4,12 +4,12 @@ Die Steuerplatine besteht aus drei Teilen, die **in einem späteren Schritt** vo
 > Zu beachten bei selbst hergestellten Platinen:
 Zuerst müssen die Vias der Platine gelötet werden, um die Leiterbahnen auf beiden Seiten miteinander zu verbinden. Im nachfolgenden Viaplan kann die Position jedes Vias eingesehen werden. Außerdem wird von den Projektleitern auf Wunsch eine Viaschablone ausgeteilt.
 
-> Link Viaplan
+[Viaplan](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Steuerplatinen%20Produktionsdaten%20V1.1/Wortuhr-Steuerplatine-NutzenNEU-ohne%20BO-%20Viaplan.pdf)
 
 ## Bestückung  Bauteilseite:
 Der Bestückungsplan der Bauteilseite befindet sich hier: 
 
-> Bestückungsplan Top
+[Bestückungsplan Top](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Steuerplatinen%20Produktionsdaten%20V1.1/Wortuhr-Steuerplatine-NutzenNEU-ohne%20BO-%20Best%C3%BCck%20Top.pdf)
 
 Die Bauteile sollten in der folgenden Reihenfolge aufgelötet werden:
 
@@ -50,7 +50,7 @@ Anschließend sollten die drei Platinen in der Reihenfolge 1-2-3 über die seitl
 
 Der Bestückungsplan der Lötseite befindet sich hier: 
 
-> Bestückungsplan Bottom
+[Bestückungsplan Bottom](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Steuerplatinen%20Produktionsdaten%20V1.1/Wortuhr-Steuerplatine-NutzenNEU-ohne%20BO-%20Best%C3%BCck%20Bottom.pdf)
 
 | Bauteilname             | Name im Schaltplan / Bestückungsplan | Anzahl | Bemerkung                                                                                                                                                                                                            |
 |-------------------------|--------------------------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
