@@ -30,7 +30,26 @@ Den Aufbau der WortUhr ohne Scheibe kann man im folgenden Bild erkennen.
 
 # Folie Rakeln
 
-> Kathi
+Zuerst wird die Folie incl. Träger- und Transferfolie gerakelt, 
+damit die Folie einen guten Halt auf der Transferfolie hat. 
+
+Dann kommt der schwierigste Teil, für den 2-3 Leute benötigt werden. Die erste Person fängt an die Trägerfolie an der Ecke mit dem Buchstaben S vorsichtig zu lösen. Die anderen beiden sind dafür verantwortlich, dass die erste Person, die Folie nicht zu schnell löst und Buchstaben mit abreißt. Buchstaben, die sich nicht von der Trägerfolie lösen, sollten von diesen Personen behutsam mit einer Pinzette von der Trägerfolie gelöst werden und auf die Transferfolie gedrückt werden. Alternativ kann der Folienabzieher mit der Trägerfolie ein kleines Stück zurück gehen und versuchen den Buchstaben selbst wieder anzudrücken. Ist der Buchstabe angedrückt sollte dieser beim erneuten Abziehen von einer Pinzette auf die Transferfolie gedrückt werden. Zuerst sollte die Folie diagonal abgezogen werden, bis sie waagerecht über die Seite von den Buchstaben S und G  gezogen werden kann.
+
+Ist die Trägerfolie komplett gelöst, schaut im Licht, ob noch Buchstaben hochstehen oder sich Luftblasen gebildet haben. Ist dies der Fall so löst diesen KLEINEN Teil der Folie mit einer Pinzette komplett von der Transferfolie und streicht in anschließend vorsichtig wieder drauf. Sind keine Luftblasen mehr vorhanden, wird die Folie mit einer Spüli-Wasser-Mischung so eingesprüht, dass sie überall leicht mit Wasser benetzt ist, aber nicht in Wasser schwimmt.
+Direkt im Anschluss eine Folie von der Plexiglasscheibe abziehen und diese auch einsprühen.
+Das Plexiglas wird nun langsam auf die Folie herabgesenkt. Dazu halten zwei Personen die Scheiben an einer Kante der Folie passend an. Ein dritter hält die Scheibe an der oberen Kante fest und senkt diese langsam ab. Beim Absenken sollte die Luft beriets mit den Händen herausgestrichen werden.
+
+Nun geht es ans Rakeln. Dazu dreht man die Platte so, dass die Transferfolie oben liegt. Angefangen wird oben in der Mitte. Von dort wird nach rechts und links gerakelt. So arbeitet man sich bis nach Unten durch. Rakelt mit Druck, aber dennoch vorsichtig, damit die Transferfolie nicht zerreißt. Diesen Vorgang wiederholt ihr so oft, bis von der anderen Seite keine Luftbläschen mehr zu sehen sind. Dann kann die Transferfolie vorsichtig abgezogen werden. NICHT ZERKNÜLLEN! Im 
+Anschluss die Folie auf der anderen Seite der Scheibe abziehen und die Transferfolie stattdessen auf diese Seite der Scheibe kleben, indem zwei Personen die Transferfolie an den Ecken nah über die Plexiglasscheibe halten und die dritte Person von der Mitte aus nach außen rakelt. Überstehende Reste der Transferfolie mit dem Kattermesser abschneiden.
+
+# Zusammenbau
+Die Uhr wird anschließend in der unten stehenden Reihenfolge zusammengebaut: 
+1. Außenrahmen
+2. Gerakelte Folie
+3. Innenrahmen
+4. Gitter
+5. Platinen und LED Streifen (zusammengesteckt wie beim Kapitel Inbetriebnahme beschrieben)
+6. Rückwand
 
 # Ende
 
