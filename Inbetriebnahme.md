@@ -11,7 +11,7 @@ Wenn das in Ordnung ist dann können die Optokoppler auf die Sockel gesteckt wer
 Auch hier wird wieder eine Sichtprüfung der Lötstellen, Kondensatorpolung und Kurzschlüsse gemacht.
 
 # Zusammenstecken
-Die beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden.
+Die beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden. Pin 1 der einen Seite geht auf Pin 1 der anderen Seite des Flachbandkabels.
 ![Flachbandkabel](https://github.com/piapiekarek/WortUhr/blob/master/Media/Flachbandkabel.jpg)
 Das STM Board wird auf die Platine gesteckt. Auf der Platine ist die Richtung des STM Boards durch die Aufschrift USB, was auf den Microusb Anschluss des STMs hinweist, gekennzeichnet. Das ESP Board und die RTC ist für den ersten Test nicht nötig.
 Anschließend wird zwischen die beiden Platinen der erste LED Streifen zum Testen gesteckt.
