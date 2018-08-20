@@ -37,10 +37,10 @@ Dann kommt der schwierigste Teil, für den 2-3 Leute benötigt werden. Die erste
 
 Ist die Trägerfolie komplett gelöst, schaut im Licht, ob noch Buchstaben hochstehen oder sich Luftblasen gebildet haben. Ist dies der Fall so löst diesen KLEINEN Teil der Folie mit einer Pinzette komplett von der Transferfolie und streicht in anschließend vorsichtig wieder drauf. Sind keine Luftblasen mehr vorhanden, wird die Folie mit einer Spüli-Wasser-Mischung so eingesprüht, dass sie überall leicht mit Wasser benetzt ist, aber nicht in Wasser schwimmt.
 Direkt im Anschluss eine Folie von der Plexiglasscheibe abziehen und diese auch einsprühen.
-Das Plexiglas wird nun langsam auf die Folie herabgesenkt. Dazu halten zwei Personen die Scheiben an einer Kante der Folie passend an. Ein dritter hält die Scheibe an der oberen Kante fest und senkt diese langsam ab. Beim Absenken sollte die Luft beriets mit den Händen herausgestrichen werden.
+Das Plexiglas wird nun langsam auf die Folie herabgesenkt. Dazu halten zwei Personen die Scheiben an einer Kante der Folie passend an. Ein dritter hält die Scheibe an der oberen Kante fest und senkt diese langsam ab. Beim Absenken sollte die Luft bereits mit den Händen herausgestrichen werden.
 
 Nun geht es ans Rakeln. Dazu dreht man die Platte so, dass die Transferfolie oben liegt. Angefangen wird oben in der Mitte. Von dort wird nach rechts und links gerakelt. So arbeitet man sich bis nach Unten durch. Rakelt mit Druck, aber dennoch vorsichtig, damit die Transferfolie nicht zerreißt. Diesen Vorgang wiederholt ihr so oft, bis von der anderen Seite keine Luftbläschen mehr zu sehen sind. Dann kann die Transferfolie vorsichtig abgezogen werden. NICHT ZERKNÜLLEN! Im 
-Anschluss die Folie auf der anderen Seite der Scheibe abziehen und die Transferfolie stattdessen auf diese Seite der Scheibe kleben, indem zwei Personen die Transferfolie an den Ecken nah über die Plexiglasscheibe halten und die dritte Person von der Mitte aus nach außen rakelt. Überstehende Reste der Transferfolie mit dem Kattermesser abschneiden.
+Anschluss die Folie auf der anderen Seite der Scheibe abziehen und die Transferfolie stattdessen auf diese Seite der Scheibe kleben, indem zwei Personen die Transferfolie an den Ecken nah über die Plexiglasscheibe halten und die dritte Person von der Mitte aus nach außen rakelt. Überstehende Reste der Transferfolie mit dem Cuttermesser abschneiden.
 
 # Zusammenbau
 Die Uhr wird anschließend in der unten stehenden Reihenfolge zusammengebaut: 
