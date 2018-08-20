@@ -8,14 +8,14 @@ Zunächst wird die Platine an 12V angeschlossen (Die Optokoppler werden noch nic
 Wenn das in Ordnung ist dann können die Optokoppler auf die Sockel gesteckt werden und es kann erneut getestet werden.
 
 # Steuerplatine
-Auch hier wird wieder eine Sichtprüfung der Lötstellen, Kondensatorpolung und Kurzschlüsse gemacht.
+Auch hier wird wieder eine Sichtprüfung der Lötstellen, Polung der Kondensatoren und Kurzschlüsse gemacht.
 
 # Zusammenstecken
 Die beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden. Pin 1 der einen Seite geht auf Pin 1 der anderen Seite des Flachbandkabels.
 
 ![Flachbandkabel](https://github.com/piapiekarek/WortUhr/blob/master/Media/Flachbandkabel.jpg)
 
-Das STM Board wird auf die Platine gesteckt. Auf der Platine ist die Richtung des STM Boards durch die Aufschrift USB, was auf den Microusb Anschluss des STMs hinweist, gekennzeichnet. Das ESP Board und die RTC ist für den ersten Test nicht nötig.
+Das STM Board wird auf die Platine gesteckt. Auf der Platine ist die Richtung des STM Boards durch die Aufschrift USB, was auf den Micro-USB Anschluss des STMs hinweist, gekennzeichnet. Das ESP Board und die RTC ist für den ersten Test nicht nötig.
 Anschließend wird zwischen die beiden Platinen der erste LED Streifen zum Testen gesteckt.
 Der erste Streifen geht von der Steuerplatine ganz links runter auf die Powerplatine (Pfeilrichtung beachten).
 Nun können die Platinen mit einem Labornetzteil auf 12V getestet werden. Der Strom sollte erst langsam hochgestellt werden.
