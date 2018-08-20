@@ -5,7 +5,7 @@ Eine gute Anleitung zum programmieren des STM32 findet ihr hier:
 # ESP
 Eine gute Anleitung zum programmieren des ESP findet ihr hier:
 [https://www.mikrocontroller.net/articles/WordClock_mit_WS2812#Konfiguration_des_WLAN-Moduls](https://www.mikrocontroller.net/articles/WordClock_mit_WS2812#Konfiguration_des_WLAN-Moduls)
-**Unsere Steuerplatine ist mit dem Shield >V3 kompatibel, also können wir den PRO/RUN Jumper benutzen.**
+**Unsere Steuerplatine ist mit dem Shield >V3 kompatibel, also können wir den PROG/RUN Jumper benutzen.**
 
 # OTA
 Wenn die Uhr bereits läuft kann die Software über WLAN aktualisiert werden.  
