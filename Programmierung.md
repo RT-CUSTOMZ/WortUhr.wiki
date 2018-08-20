@@ -6,7 +6,7 @@ Eine gute Anleitung zum programmieren des STM32 findet ihr hier:
 Eine gute Anleitung zum programmieren des ESP findet ihr hier:
 [https://www.mikrocontroller.net/articles/WordClock_mit_WS2812#Konfiguration_des_WLAN-Moduls](https://www.mikrocontroller.net/articles/WordClock_mit_WS2812#Konfiguration_des_WLAN-Moduls)
 
-#OTA
+# OTA
 Wenn die Uhr bereits läuft kann die Software über WLAN aktualisiert werden.
 Der Update Host für unsere Hardware lautet: wortuhr.42volt.de
 Ansonsten verläuft alles, wie hier beschrieben:
