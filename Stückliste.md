@@ -5,6 +5,7 @@ Was ihr für das Projekt alles benötigt:
 * * Bauteile
 * * STM32F103C8T6 Minimum Development Board ("Blue Pill")
 * * ESP8266 Board: ESP-12F
+* * I2C Modul mit DS3231 und AT24C32 EEPROM
 * Powerplatine
 * Netzteil 12V 2A - 2,5A (19V möglich)
 * Programmieradapter zur ersten Programmierung
