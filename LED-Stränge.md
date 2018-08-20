@@ -1,14 +1,14 @@
 Um die LED Streifen zu löten müssen die folgenden Schritte ausgeführt werden:
 
 # 1. LEDs Testen
-## 1. Microcontroller Board
-Zum Testen der LEDs wird ein Microcontroller Board an die Teilnehmer ausgegeben. 
+## 1. Mikrocontroller Board
+Zum Testen der LEDs wird ein Mikrocontroller Board an die Teilnehmer ausgegeben. 
 ## 2. Anschluss an die Versorgungsleitungen und Datenleitung
 An die LED Streifen ist eine Buchsenleiste angeschlossen. Die 5V und GND (0V) Pins müssen an ein 5 Volt Labornetzteil angeschlossen werden. Der Din (Data In) Pin des LED Streifens wird an den Pin ... am Microcontroller Board angeschlossen.
 ## 3. Kontrolle der LEDs
 Anschließend wird geschaut ob alle LEDs an dem Streifen leuchten. Die erste LED die nicht leuchtet wird aus dem Streifen herausgeschnitten. Anschließend wird der der nächste Pin (von den LEDs die noch nicht geleuchtet haben) wieder an den funktionierenden Teil angelötet.
 ## 4. Defekte Ausgangspins
-Es kann passieren, dass der Ausgangspin D_out von der LED **vor** der herausgetrennten kaputt ist. Wenn mehr als eine LED nacheinander nicht leuten, sollte dies zuerst getestet werden. Die LED wird dann wieder herausgetrennt und die zuvor herausgetrennte LED kann erstmal wieder in den Strang eingelötet werden, da ja vermutlich der Ausgang der vorherigen kaputt ist und nicht der Eingang dieser LED. Diese Schritte müssen wiederholt werden, bis alle verbleibenden LEDs am Strang leuchten.
+Es kann passieren, dass der Ausgangspin D_out von der LED **vor** der herausgetrennten kaputt ist. Wenn mehr als eine LED nacheinander nicht leuchten, sollte dies zuerst getestet werden. Die LED wird dann wieder herausgetrennt und die zuvor herausgetrennte LED kann erstmal wieder in den Strang eingelötet werden, da ja vermutlich der Ausgang der vorherigen kaputt ist und nicht der Eingang dieser LED. Diese Schritte müssen wiederholt werden, bis alle verbleibenden LEDs am Strang leuchten.
 ## 5. Hilfe
 Wenn ihr euch nicht sicher seid, könnt ihr immer eure Betreuer fragen :)
 
@@ -35,13 +35,13 @@ Die Kupfer Pads müssen alle mit Lötzinn versehen werden. Hilfreich kann hierbe
 ***
 
 # 5. LEDs trennen
-Alle LEDs müssen in diesem Schritt voneinander getrennt werden. Es muss darauf geachtet werden, dass die Pads mittig mit einem kleinen Seitenschneider (ein großer ist unpräzise beim Schnitt) durchtrennt werden. Es sollte sehr sorgsam gemacht werden, damit möglicht keine LEDs verschwendet werden. Wenn eines der Pads aus versehen abgeschnitten wurde, ist die LED unbrauchbar. Außerdem ist das Löten sehr viel einfacher wenn die Pads immer gleich groß sind.
+Alle LEDs müssen in diesem Schritt voneinander getrennt werden. Es muss darauf geachtet werden, dass die Pads mittig mit einem kleinen Seitenschneider (ein großer ist unpräzise beim Schnitt) durchtrennt werden. Es sollte sehr sorgsam gemacht werden, damit möglichst keine LEDs verschwendet werden. Wenn eines der Pads aus versehen abgeschnitten wurde, ist die LED unbrauchbar. Außerdem ist das Löten sehr viel einfacher wenn die Pads immer gleich groß sind.
 
 ***
 
 # 6. Löten
 ## 1. Schablonen
-Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinahe Quadratische Aussparungen, die zur Platzierung der LEDs dienen. Die Langen Aussparungen dienen hingegen zur Platzierung der Drahtstücke. Der Streifen der hieraus erzäugt wird ist ein halber LED Strang. Diese Schablonen sind für den wiederholten Gebrauch erstellt worden und sollten deshalb vorsichtig verwendet werden.
+Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinahe Quadratische Aussparungen, die zur Platzierung der LEDs dienen. Die Langen Aussparungen dienen hingegen zur Platzierung der Drahtstücke. Der Streifen der hieraus erzeugt wird ist ein halber LED Strang. Diese Schablonen sind für den wiederholten Gebrauch erstellt worden und sollten deshalb vorsichtig verwendet werden.
 
 >Bild Schablone
 
