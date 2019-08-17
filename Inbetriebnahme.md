@@ -13,7 +13,7 @@ Auch hier wird wieder eine Sichtprüfung der Lötstellen, Polung der Kondensator
 # Zusammenstecken
 Die beiden Platinen werden über ein 51cm langes 10-Poliges Flachbandkabel miteinander verbunden. Pin 1 der einen Seite geht auf Pin 1 der anderen Seite des Flachbandkabels.
 
-![Flachbandkabel](https://github.com/piapiekarek/WortUhr/blob/master/Media/Flachbandkabel.jpg)
+![Flachbandkabel](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Flachbandkabel.jpg)
 
 Das STM Board wird auf die Platine gesteckt. Auf der Platine ist die Richtung des STM Boards durch die Aufschrift USB, was auf den Micro-USB Anschluss des STMs hinweist, gekennzeichnet. Das ESP Board und die RTC ist für den ersten Test nicht nötig.
 Anschließend wird zwischen die beiden Platinen der erste LED Streifen zum Testen gesteckt.
@@ -22,7 +22,7 @@ Nun können die Platinen mit einem Labornetzteil auf 12V getestet werden. Der St
 Wenn dies funktioniert können weitere LED Streifen, bei ausgeschalteter Platine hinzugefügt werden. Auch die RTC und der ESP können aufgesteckt werden. Die Richtung des ESPs ist durch eine Linie auf der Platine gekennzeichnet, welche die Position der Antenne auf dem ESP anzeigt.
 
 Hier sind noch die Schaltpläne für die Inbetriebnahme:
-* [Schaltplan Steuerplatine](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Steuerplatinen%20Produktionsdaten%20V1.1/Wortuhr-Steuerplatine-NutzenNEU-ohne%20BO-%20Schematic.pdf)
-* [Schaltplan Powerplatine](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Schematic.pdf)
+* [Schaltplan Steuerplatine](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Hardware/Alt/Steuerplatinen%20Produktionsdaten%20V1.1/Wortuhr-Steuerplatine-NutzenNEU-ohne%20BO-%20Schematic.pdf)
+* [Schaltplan Powerplatine](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Hardware/Alt/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Schematic.pdf)
 
-![Aufbau der Platinen](https://github.com/piapiekarek/WortUhr/blob/master/Media/Aufbau.JPG)
+![Aufbau der Platinen](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Aufbau.JPG)
