@@ -48,8 +48,8 @@ Die Teilnehmer erhalten Schablonen von den Betreuern. Diese haben kleine, beinah
 ## 2. Einlegen in die Schablone
 Die LEDs werden in die Schablonen eingelegt. **Wichtig** ist hierbei die Einhaltung der Datenrichtung. Diese wird durch kleine Pfeile auf den LED Streifen gekennzeichnet. Beim Einlegen in die Schablone müssen alle Pfeile in die gleiche Richtung zeigen. 
 
-![LEDs in der Schablone](https://github.com/piapiekarek/WortUhr/blob/master/Media/Schablone.JPG)
-![LEDs in der Schablone komplett](https://github.com/piapiekarek/WortUhr/blob/master/Media/Schablone%20Ganz.JPG)
+![LEDs in der Schablone](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Schablone.JPG)
+![LEDs in der Schablone komplett](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Schablone%20Ganz.JPG)
 
 ### Säubern der Schablone
 Da das aus dem Lötzinn ausgetretene Flussmittel die Schablone und die Unterlage nach und nach verklebt, ist es hilfreich, diese ab un zu mit Patinenreiniger zu säubern. Hiermit sollte jedoch sparsam umgegangen werden. Bevor die Schablone wieder genutzt wird, sollten die Oberflächen mit einem Papiertuch getrocknet werden. Die LED Streifen sollten nicht mit dem Reiniger in Berührung kommen.
