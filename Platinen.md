@@ -1,6 +1,6 @@
 Die WortUhr ist aus den folgenden Teilen aufgebaut: 
 
-![Aufbau der WortUhr](https://github.com/piapiekarek/WortUhr/blob/master/Media/Struktur_Platinen.png)
+![Aufbau der WortUhr](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Struktur_Platinen.png)
 
 In den folgenden Unterkapiteln wird der Aufbau der drei Teile, also der beiden Platinen und der LED Stränge beschrieben.
 
