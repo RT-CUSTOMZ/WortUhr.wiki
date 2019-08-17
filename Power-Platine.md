@@ -4,12 +4,12 @@ Die Powerplatine besteht aus drei Teilen, die **in einem späteren Schritt** von
 > Zu beachten bei selbst hergestellten Platinen:
 Zuerst müssen die Vias der Platine gelötet werden, um die Leiterbahnen auf beiden Seiten miteinander zu verbinden. Im nachfolgenden Viaplan kann die Position jedes Vias eingesehen werden. Außerdem wird von den Projektleitern auf Wunsch eine Viaschablone ausgeteilt.
 
-[Viaplan](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Viaplan.pdf)
+[Viaplan](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Hardware/Alt/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Viaplan.pdf)
 
 ## Bestückung  Bauteilseite:
 Der Bestückungsplan der Bauteilseite befindet sich hier: 
 
-[Bestückungsplan Top](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Best%C3%BCck%20Top.pdf)
+[Bestückungsplan Top](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Hardware/Alt/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Best%C3%BCck%20Top.pdf)
 
 Die Bauteile sollten in der folgenden Reihenfolge aufgelötet werden:
 
@@ -38,7 +38,7 @@ Anschließend sollten die drei Platinen in der Reihenfolge 1-2-3 über die seitl
 
 Der Bestückungsplan der Lötseite befindet sich hier: 
 
-[Bestückungsplan Bottom](https://github.com/piapiekarek/WortUhr/blob/master/Hardware/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Best%C3%BCck%20Bottom.pdf)
+[Bestückungsplan Bottom](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Hardware/Alt/Netzteilplatinen%20V1.1/Wortuhr-Netzteilplatine%20-Nutzen-Best%C3%BCck%20Bottom.pdf)
 
 | Bauteilname             | Name im Schaltplan / Bestückungsplan | Anzahl | Bemerkung                                                                                                                                                                                                            |
 |-------------------------|--------------------------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
