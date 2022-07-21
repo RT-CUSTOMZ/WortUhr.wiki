@@ -11,6 +11,7 @@ Zusätzlich  müssen zwei Bohrungen für die Taster oben links in die Ecke der R
 # Aufbau des Gitters
 Es gibt insgesamt 4 verschiedene Typen von Gitterstreifen aus Graupappe, welche nummeriert sind und nach dem folgenden Schema aufgebaut werden müssen:
 ## Achtung im folgenden Bild sind die Nummer 1 und 2 der Streifen vertauscht. 1=ohne Ausschnitt, 2 = mit Ausschnitt
+## Statt 15x1 und 5x2 müssen 15x2 und 5x1 verbaut werden.
 
 ![ Gitter Aufbau](https://github.com/RT-CUSTOMZ/WortUhr/blob/master/Media/Gitter%20Aufbau.png)
 
